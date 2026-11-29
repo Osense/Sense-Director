@@ -1,5 +1,8 @@
-node_modules/
-review-preview.png
 *.log
+.dev.vars
 .env
 .env.*
+.wrangler/
+dist/
+node_modules/
+review-preview.png
