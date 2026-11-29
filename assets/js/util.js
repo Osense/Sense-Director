@@ -207,7 +207,7 @@ const BRAND = new URL('../brand/', import.meta.url).href;
 /** WSNS 홈페이지 주소 (소스: kwonohhwan-wes/WSNS, 비공개). 주소가 바뀌면 여기 한 줄만 바꾸면 된다 */
 export const WSNS_SITE = 'https://wsns.studio';
 /** WSNS 서버 함수 (Supabase Edge Functions, 프로젝트 WSNS) */
-export const WSNS_API = 'https://fsmygjpmriblcbpeqjgq.supabase.co/functions/v1';
+export const WSNS_API = 'https://cqqhvxrgugomyekbpwqp.supabase.co/functions/v1';
 export const WSNS_HOME = () => WSNS_SITE + (lang === 'en' ? '/en/' : '/');
 let markText = '';
 // 보고서(HTML 파일)에 그대로 넣을 수 있게 마크 SVG를 미리 읽어 둔다
